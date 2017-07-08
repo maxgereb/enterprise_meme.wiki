@@ -37,7 +37,7 @@ The required packages are:
 
 [react-bootstrap](https://react-bootstrap.github.io/getting-started.html)
 
-[faker](https://github.com/practicalmeteor/meteor-faker)
+[faker](https://atmospherejs.com/practicalmeteor/faker)
 
 You can install all of them in one command, just copy this line to your command line interface, while you are at ../enterprise_meme:
 
@@ -57,4 +57,3 @@ You can visit the site via browser by visiting: localhost:3000
 
 [Comment Section](https://github.com/maxgereb/enterprise_meme/wiki/Comment-Section)
 
-[Content Generator](https://atmospherejs.com/practicalmeteor/faker)
