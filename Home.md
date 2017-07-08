@@ -58,3 +58,4 @@ You can visit the site via browser by visiting: localhost:3000
 
 [Comment Section](https://github.com/maxgereb/enterprise_meme/wiki/Comment-Section)
 
+[Follow](https://github.com/maxgereb/enterprise_meme/wiki/Follow)
