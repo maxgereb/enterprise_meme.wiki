@@ -13,3 +13,18 @@ Welcome to the Meme Fiesta Wiki!
     *Change your first name and surname
 * Follow your fellow users
 * Comment on posts
+
+
+## **Table of Content:**
+
+**How to install:**
+Clone the github repository to your desired location.
+The general set up is already done, you only have to install some missing packages.
+The required packages are:
+
+[babel-runtime](https://atmospherejs.com/meteor/babel-runtime)
+
+**API:**
+
+
+
