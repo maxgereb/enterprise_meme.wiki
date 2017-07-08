@@ -46,7 +46,6 @@ After downloading these packages, you are good to go.
 Simply run meteor.
 You can visit the site via browser by visiting: localhost:3000
 
-**API:**
-
-
+**Functionlity:**
+[Groups](https://github.com/maxgereb/enterprise_meme/wiki/Groups)
 
