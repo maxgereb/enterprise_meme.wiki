@@ -13,6 +13,7 @@ Welcome to the Meme Fiesta Wiki!
     * Change your first name and surname
 * Follow your fellow users
 * Comment on posts
+* Random Content Generator
 
 
 ## **Table of Content:**
@@ -55,3 +56,5 @@ You can visit the site via browser by visiting: localhost:3000
 [Meme](https://github.com/maxgereb/enterprise_meme/wiki/Meme)
 
 [Comment Section](https://github.com/maxgereb/enterprise_meme/wiki/Comment-Section)
+
+[Content Generator](https://atmospherejs.com/practicalmeteor/faker)
