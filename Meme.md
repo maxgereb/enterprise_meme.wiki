@@ -17,5 +17,5 @@ After successfully uploading a meme, you can handle it in various ways:
 
 `downvote()` - Allows you to downvote the meme
 
-You may also [comment]() on a meme.
+You may also [comment](https://github.com/maxgereb/enterprise_meme/wiki/Comment-Section) on a meme.
 
