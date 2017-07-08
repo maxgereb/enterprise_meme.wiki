@@ -19,6 +19,7 @@ Welcome to the Meme Fiesta Wiki!
 ## **Table of Content:**
 
 **How to install:**
+
 Clone the github repository(https://github.com/maxgereb/enterprise_meme.git) to your desired location.
 The general set up is already done, you only have to install some missing packages.
 The required packages are:
