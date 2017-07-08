@@ -43,7 +43,7 @@ You can install all of them in one command, just copy this line to your command 
 meteor npm install --save babel-runtime jquery react react-dom react-router prop-types react-bootstrap faker
 
 After downloading these packages, you are good to go.
-Just go to ../enterprise_meme and run meteor.
+Simply run meteor.
 You can visit the site via browser by visiting: localhost:3000
 
 **API:**
