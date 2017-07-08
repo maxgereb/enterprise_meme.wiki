@@ -14,4 +14,4 @@ After creating an account you may change some information of yourself:
 
 `_changePassword()` - To change your password
 
-The profile page allows you to see all your uploaded [memes](https://github.com/maxgereb/enterprise_meme/wiki/Meme) as well as all the people you [follow]().
+The profile page allows you to see all your uploaded [memes](https://github.com/maxgereb/enterprise_meme/wiki/Meme) as well as all the people you [follow](https://github.com/maxgereb/enterprise_meme/wiki/Follow).
