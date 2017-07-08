@@ -50,3 +50,8 @@ You can visit the site via browser by visiting: localhost:3000
 
 [Groups](https://github.com/maxgereb/enterprise_meme/wiki/Groups)
 
+[Profile](https://github.com/maxgereb/enterprise_meme/wiki/Profile)
+
+[Meme](https://github.com/maxgereb/enterprise_meme/wiki/Meme)
+
+[Comment Section](https://github.com/maxgereb/enterprise_meme/wiki/Comment-Section)
